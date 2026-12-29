@@ -6,7 +6,8 @@ Linux packages for **Happy Bird**, for x86_64/amd64 systems.
 
 | Version | Debian package | AppImage |
 |---|---|---|
-| 2.8.1 | [happybird_2.8.1_amd64.deb](happybird_2.8.1_amd64.deb) | [HappyBird-2.8.1-x86_64.AppImage](HappyBird-2.8.1-x86_64.AppImage) | **Latest**
+| 2.8.2 | [happybird_2.8.2_amd64.deb](happybird_2.8.2_amd64.deb) | [HappyBird-2.8.2-x86_64.AppImage](HappyBird-2.8.2-x86_64.AppImage) | **Latest**
+| 2.8.1 | [happybird_2.8.1_amd64.deb](happybird_2.8.1_amd64.deb) | [HappyBird-2.8.1-x86_64.AppImage](HappyBird-2.8.1-x86_64.AppImage) |
 | 2.8.0 | [happybird_2.8.0_amd64.deb](happybird_2.8.0_amd64.deb) | [HappyBird-2.8.0-x86_64.AppImage](HappyBird-2.8.0-x86_64.AppImage) |
 | 2.7.0 | [happybird_2.7.0_amd64.deb](happybird_2.7.0_amd64.deb) | [HappyBird-2.7.0-x86_64.AppImage](HappyBird-2.7.0-x86_64.AppImage) |
 | 2.6.0 | [happybird_2.6.0_amd64.deb](happybird_2.6.0_amd64.deb) | [HappyBird-2.6.0-x86_64.AppImage](HappyBird-2.6.0-x86_64.AppImage) |
@@ -19,6 +20,7 @@ downloaded content in `${XDG_DATA_HOME:-~/.local/share}/happybird/`.
 
 Newer versions:
 
+- **2.8.2** — Storefront (Shop/Inventory redesign with larger text and cards, striped awning and SHOP | INVENTORY switch, bottom-docked notice ribbon, side-by-side page transitions, FILTERS sheet, inventory showcase, redesigned buy dialog and daily reward tiles). Gameplay, prices and saves unchanged.
 - **2.8.1** — Interface Refinement (notice placement, shared tabs/key hints, icon tooltips, shop polish).
 - **2.8.0** — Premium Interface (tabbed Settings, shared menu styling, screen transitions, redesigned pause card).
 - **2.7.0** — Performance & Smoothness (`SaveWriter`, `FramePacer`, `request_fine_timer`, lower memory use).
@@ -29,7 +31,7 @@ Newer versions:
 ## Install the Debian package
 
 ```bash
-sudo apt install ./happybird_2.8.1_amd64.deb
+sudo apt install ./happybird_2.8.2_amd64.deb
 happybird
 ```
 
@@ -40,14 +42,14 @@ AppImages to run several versions side by side.
 ## Run the AppImage
 
 ```bash
-chmod +x HappyBird-2.8.1-x86_64.AppImage
-./HappyBird-2.8.1-x86_64.AppImage
+chmod +x HappyBird-2.8.2-x86_64.AppImage
+./HappyBird-2.8.2-x86_64.AppImage
 ```
 
 If FUSE is unavailable:
 
 ```bash
-./HappyBird-2.8.1-x86_64.AppImage --appimage-extract-and-run
+./HappyBird-2.8.2-x86_64.AppImage --appimage-extract-and-run
 ```
 
 ## Saves
@@ -64,6 +66,8 @@ ${XDG_DATA_HOME:-~/.local/share}/happybird/happybird_save.json
 sha256sum -c SHA256SUMS
 ```
 
+- `happybird_2.8.2_amd64.deb`: `486f21311f4616f03d62652f0079f2d93ebb4daf9d03c9f3b0c928c646852d70`
+- `HappyBird-2.8.2-x86_64.AppImage`: `588e4edc2643c955cba47ec3842b64f6e1d540b3d7ab202cd0b607a85d9b64ee`
 - `happybird_2.8.1_amd64.deb`: `4d3fdfb83cd33ac0010b63d4a23561b4f20690ef8a0991d18a283f9a39450d7e`
 - `HappyBird-2.8.1-x86_64.AppImage`: `c42056027e08bed5a1545b07b0f564014de58e4b39ab99b8049c36050b019dcc`
 - `happybird_2.8.0_amd64.deb`: `3ef750f3981f52643f1080733dad161bc96beb90c25058592adda22334e90370`
